@@ -1,1 +1,1 @@
-Welcome to the Joomla-Academy-Onboarding wiki
+The Joomla Academy is a global program that aims to bring new contributors and improved features to Joomla by providing mentored coaching and teaching for students with PHP, JavaScript, UX, and UI skills. This initiative, managed by Open Source Matters (OSM), creates a pathway for students to learn about open-source development while contributing meaningful code to the Joomla ecosystem.
