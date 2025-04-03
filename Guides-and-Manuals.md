@@ -1,0 +1,1 @@
+[Joomla Developers Manual](https://manual.joomla.org/)
