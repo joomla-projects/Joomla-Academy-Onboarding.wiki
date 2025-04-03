@@ -12,4 +12,4 @@
 
 ## Additional Resources
 - [FAQ](FAQ)
-- [External Docs](https://external.link)
+- [External Docs](https://joomla.org)
