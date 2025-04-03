@@ -3,6 +3,8 @@
 ## Getting Started
 - [Introduction](Home)
 - [Quick Start](Quick-Start)
+- [The Sponsors](sponsors)
+
 
 ## Development
 - [Code Structure](Code-Structure)
