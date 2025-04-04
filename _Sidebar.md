@@ -16,8 +16,12 @@
 ## Development
 - [Code Structure](code-structure)
   - [› Joomla 5.x Coding Standards](joomla-5.x-coding-standards)
+  - [› Git Workflow](git-workflow)
+  - [› Git Workflow](git-workflow)
+## Student Responsibilities
+- [Students Need To](students-need-to)
+## The Sponsors
+- [Our Amazing Sponsors](our-amazing-sponsors)
 
-
-## Additional Resources
 - [FAQ](FAQ)
 - [External Docs](https://joomla.org)
