@@ -1,0 +1,3 @@
+- PHP 8.1 or higher
+- MySQL 5.7 or higher / PostgreSQL 12.0 or higher
+- Apache 2.4 or higher / Nginx 1.18 or higher
