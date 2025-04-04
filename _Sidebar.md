@@ -11,6 +11,7 @@
   - [› How to Apply](how-to-apply)
   - [› System Requirements](system-requirements)
   - [› Recommended Development Tools](recommended-development-tools)
+  - [› Setting Up Joomla Locally](setting-up-joomla-locally)
 
 ## Development
 - [Code Structure](code-structure)
