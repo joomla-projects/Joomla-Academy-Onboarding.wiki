@@ -7,6 +7,8 @@
   - [› Timeline for October 2025 Intake](timeline-october-2025)
   - [› Enhanced SEO Integration](enhanced-seo-integration)
   - [› Advanced Migration Tools](advanced-migration-tools)
+  - [› Eligibility Requirements](eligibility-requirements)
+
 
 
 ## Development
