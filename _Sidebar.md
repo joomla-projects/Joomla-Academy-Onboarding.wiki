@@ -9,6 +9,7 @@
   - [› Advanced Migration Tools](advanced-migration-tools)
   - [› Eligibility Requirements](eligibility-requirements)
   - [› How to Apply](how-to-apply)
+  - [› System Requirements](system-requirements)
 
 
 ## Development
