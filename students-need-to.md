@@ -1,0 +1,6 @@
+- Submit high-quality work (code and documentation)
+- Communicate regularly about progress, plans, and obstacles
+- Re-evaluate work scope when significantly ahead or behind schedule
+- Engage with both mentors and the broader Joomla community
+- Promptly inform about any reduction in work capacity
+- Respond constructively to feedback
