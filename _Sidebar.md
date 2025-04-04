@@ -8,7 +8,7 @@
   - [› Enhanced SEO Integration](enhanced-seo-integration)
   - [› Advanced Migration Tools](advanced-migration-tools)
   - [› Eligibility Requirements](eligibility-requirements)
-
+  - [› How to Apply](how-to-apply)
 
 
 ## Development
