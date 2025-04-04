@@ -5,6 +5,8 @@
   - [› Program Structure](program-structure)
   - [› Timeline for April 2025 Intake](timeline-april-2025)
   - [› Timeline for October 2025 Intake](timeline-october-2025)
+  - [› Enhanced SEO Integration](enhanced-seo-integration)
+  - [› Advanced Migration Tools](advanced-migration-tools)
 
 
 ## Development
