@@ -21,7 +21,7 @@
 - [Students Need To](students-need-to)
 ## Sponsors
 - [Our Amazing Sponsors](our-amazing-sponsors)
-## Sponsors
+## Frequently Asked Questions
 - [FAQ](FAQ)
 ## External Docs
 - [External Docs](https://joomla.org)
