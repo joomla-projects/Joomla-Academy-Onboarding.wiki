@@ -1,0 +1,1 @@
+Building on the success of previous Google Summer of Code (GSoC) and Summer of Code (SOC) collaborations, the Joomla Academy takes control of our own educational initiatives. The Academy aligns with Joomla's release cycle to ensure student contributions make it into production.
