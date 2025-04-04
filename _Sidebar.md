@@ -15,7 +15,8 @@
 
 ## Development
 - [Code Structure](code-structure)
-- [API Guide](API-Guide)
+  - [› Joomla 5.x Coding Standards](joomla-5.x-coding-standards)
+
 
 ## Additional Resources
 - [FAQ](FAQ)
