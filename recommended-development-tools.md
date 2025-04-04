@@ -1,0 +1,5 @@
+- Git for version control
+- GitHub account for code submissions
+- Code editor with PHP support (VS Code, PhpStorm, etc.)
+- Composer for PHP dependency management
+- Node.js and npm for JavaScript development
