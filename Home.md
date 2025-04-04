@@ -1,6 +1,6 @@
 # 🎓 Welcome to the Joomla Academy!
 
-The **Joomla Academy** is a global initiative dedicated to nurturing new contributors and enhancing the Joomla ecosystem. Managed by **Open Source Matters (OSM)**, our mission is to provide mentored coaching and teaching for students with skills in PHP, JavaScript, UX, and UI, fostering their growth in open-source development.
+The **Joomla Academy** is a global initiative dedicated to nurturing new contributors and enhancing the Joomla ecosystem. Managed by **[Open Source Matters (OSM)](https://www.opensourcematters.org/)**, our mission is to provide mentored coaching and teaching for students with skills in PHP, JavaScript, UX, and UI, fostering their growth in open-source development.
 
 ---
 
