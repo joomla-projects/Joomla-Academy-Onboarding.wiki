@@ -1,13 +1,9 @@
 # Joomla Academy
-
-## Getting Started
-- [Introduction](Home)
---[Welcome to the Joomla Academy!](welcome)
---[About the Joomla Academy](about)
---[Program Structure](program-structure)
---[Timeline for April 2025 Intake](timeline)
-- [Quick Start](quick-Start)
-- [The Sponsors](sponsors)
+- [Getting Started](Home)
+  - [› Welcome to the Joomla Academy!](welcome)
+  - [› About the Joomla Academy](about)
+  - [› Program Structure](program-structure)
+  - [› Timeline for April 2025 Intake](timeline)
 
 
 ## Development
