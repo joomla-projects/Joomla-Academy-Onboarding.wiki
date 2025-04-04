@@ -3,8 +3,8 @@
   - [› Welcome to the Joomla Academy!](welcome)
   - [› About the Joomla Academy](about)
   - [› Program Structure](program-structure)
-  - [› Timeline for April 2025 Intake](timeline)
-  - [› Timeline for October 2025 Intake](timeline)
+  - [› Timeline for April 2025 Intake](timeline-april-2025)
+  - [› Timeline for October 2025 Intake](timeline-october-2025)
 
 
 ## Development
