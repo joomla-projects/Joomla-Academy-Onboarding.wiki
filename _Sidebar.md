@@ -20,7 +20,7 @@
   - [› Git Workflow](git-workflow)
 ## Student Responsibilities
 - [Students Need To](students-need-to)
-## The Sponsors
+## Sponsors
 - [Our Amazing Sponsors](our-amazing-sponsors)
 
 - [FAQ](FAQ)
