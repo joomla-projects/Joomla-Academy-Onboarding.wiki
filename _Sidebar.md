@@ -21,6 +21,7 @@
 - [Students Need To](students-need-to)
 ## Mentor Responsibilities
 - [Mentor to-dos](mentor-to-dos)
+- [Mentor Resources](mentor-resources)
 ## Sponsors
 - [Our Amazing Sponsors](our-amazing-sponsors)
 ## Frequently Asked Questions
