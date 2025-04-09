@@ -19,6 +19,8 @@
   - [› Git Workflow](git-workflow)
 ## Student Responsibilities
 - [Students Need To](students-need-to)
+## Mentor Responsibilities
+- [Mentor to-dos](mentor-to-dos)
 ## Sponsors
 - [Our Amazing Sponsors](our-amazing-sponsors)
 ## Frequently Asked Questions
