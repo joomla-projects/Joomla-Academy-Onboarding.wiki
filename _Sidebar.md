@@ -28,3 +28,7 @@
 - [FAQ](FAQ)
 ## External Docs
 - [External Docs](https://joomla.org)
+- [Joomla Coding Standards (manual)](https://manual.joomla.org/docs/get-started/codestyle/)
+- [Joomla Coding Standards (j.org)](https://developer.joomla.org/coding-standards/html.html)
+- [Joomla Developer Network](https://developer.joomla.org)
+- [Setting Up Your Local Environment](https://docs.joomla.org/J5.x:Setting_Up_Your_Local_Environment)
