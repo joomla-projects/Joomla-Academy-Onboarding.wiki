@@ -1,0 +1,29 @@
+🧪 Joomla Plugin Task: Auto Meta Description and Keywords
+📋 Task Overview
+Your objective is to develop a custom Joomla content plugin that automatically enhances article metadata. This plugin should ensure every article has appropriate meta description and meta keywords fields filled, based on the article’s content.
+
+🎯 Task Requirements
+1. Meta Description Handling
+Check if the Joomla article has a meta description set.
+
+If it does not, extract either:
+
+The article's intro text (if available), or
+
+The first paragraph of the full article content.
+
+Save this extracted text as the article’s meta description.
+
+2. Meta Keywords Generation
+Check if the Joomla article has meta keywords set.
+
+If it does not, perform a word frequency analysis over the entire article content.
+
+Exclude common stopwords (e.g. the, and, is, of, in, etc.).
+
+Identify the most frequently occurring words, and select the top 5–10 (configurable or hardcoded).
+
+Save these words as comma-separated values in the meta keywords field.
+
+⚙️ Plugin Trigger
+Use the appropriate Joomla content plugin lifecycle events (e.g. onContentBeforeSave) to hook into article saving operations.
