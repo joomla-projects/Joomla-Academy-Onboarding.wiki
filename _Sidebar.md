@@ -12,6 +12,7 @@
   - [› System Requirements](system-requirements)
   - [› Recommended Development Tools](recommended-development-tools)
   - [› Setting Up Joomla Locally](setting-up-joomla-locally)
+  - [› Test Task](test-task)
 
 ## Development
 - [Code Structure](code-structure)
