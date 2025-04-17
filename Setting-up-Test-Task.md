@@ -1,4 +1,5 @@
 🧑‍💻 Joomla Academy Task: Developing and Sharing a Private Plugin Project
+
 🎯 Overview
 To do the task, you are required to write a Joomla plugin that automatically populates metadata fields for articles. You will complete the work independently in your own private GitHub repository and share access with Joomla Academy mentors for review and feedback.
 
