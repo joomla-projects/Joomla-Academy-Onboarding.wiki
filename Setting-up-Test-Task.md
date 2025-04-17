@@ -21,8 +21,6 @@ Set the repository visibility to Private.
 
 Add a .gitignore (select PHP), and a README.md to describe your project.
 
-Your folder should eventually look like this:
-
 
 2. Grant Access to Joomla Academy Mentors
 To allow mentors to view your private code:
