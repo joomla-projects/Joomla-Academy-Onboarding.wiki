@@ -24,7 +24,7 @@ Identify the most frequently occurring words.
 Save these words as comma-separated values in the meta keywords field.
 
 ⚙️ Plugin Trigger
-Use the appropriate Joomla content plugin lifecycle events to hook into article saving operations.
+Use the appropriate Joomla plugin lifecycle events to hook into article saving operations.
 
 ✅ Completion Checklist
 *  Plugin installs correctly via the Joomla Plugin Manager.
