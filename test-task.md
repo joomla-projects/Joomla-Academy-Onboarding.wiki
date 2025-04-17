@@ -19,11 +19,18 @@ Check if the Joomla article has meta keywords set.
 
 If it does not, perform a word frequency analysis over the entire article content.
 
-Exclude common stopwords (e.g. the, and, is, of, in, etc.).
-
-Identify the most frequently occurring words, and select the top 5–10 (configurable or hardcoded).
+Identify the most frequently occurring words.
 
 Save these words as comma-separated values in the meta keywords field.
 
 ⚙️ Plugin Trigger
-Use the appropriate Joomla content plugin lifecycle events (e.g. onContentBeforeSave) to hook into article saving operations.
+Use the appropriate Joomla content plugin lifecycle events to hook into article saving operations.
+
+✅ Completion Checklist
+*  Plugin installs correctly via the Joomla Plugin Manager.
+
+*  Meta description is set when absent, using article content.
+
+*  Meta keywords are generated dynamically and stored properly.
+
+*  Code is well-organised, commented, and adheres to Joomla coding standards.
