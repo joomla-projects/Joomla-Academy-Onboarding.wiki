@@ -13,6 +13,7 @@
   - [› Recommended Development Tools](recommended-development-tools)
   - [› Setting Up Joomla Locally](setting-up-joomla-locally)
   - [› Test Task](test-task)
+  - [› How to Set Up the Task](setting-up-test-task)
 
 ## Development
 - [Code Structure](code-structure)
