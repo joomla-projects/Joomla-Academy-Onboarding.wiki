@@ -57,7 +57,9 @@ Include:
 
 ## When you have completed the task.
 
-Please commit your code to a fresh repository in your account on GitHub. We expect you to have only the files of the test task in this repository, and we can directly download it as an installable extension from GitHub via “Code” => “Download ZIP.”.
+Please commit your code to a fresh repository in your account on GitHub. 
+> [!TIP]
+> We expect you to have only the files of the test task in this repository, and we can directly download it as an installable extension from GitHub via “Code” => “Download ZIP.”.
 
 📚 Resources
 Joomla Plugin Development: https://docs.joomla.org/Plugin_Development
