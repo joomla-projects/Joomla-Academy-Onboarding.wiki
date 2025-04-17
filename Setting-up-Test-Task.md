@@ -18,47 +18,42 @@ You will complete the work independently in **your own private GitHub repository
 - [x] Set the repository visibility to Private.
 - [x] Add a .gitignore (select PHP), and a README.md to describe your project.
 
-### 2. Grant Access to Joomla Academy Mentors - to allow mentors to view your private code:
+**2. Grant Access to Joomla Academy Mentors - to allow mentors to view your private code:**
 
-    - [x] Navigate to your repository on GitHub.
-    - [x] Click the Settings tab.
-    - [x] Select Collaborators and teams (or Manage access).
-    - [x] Click Invite a collaborator.
-    - [x] Enter the GitHub username(s) provided by your mentors.
-    - [x] Assign Read and  Write access so they can review and provide feedback via commits.
-    - [x] Once they accept the invite, mentors will be able to view your repository.
+- [x] Navigate to your repository on GitHub.
+- [x] Click the Settings tab.
+- [x] Select Collaborators and teams (or Manage access).
+- [x] Click Invite a collaborator.
+- [x] Enter the GitHub username(s) provided by your mentors.
+- [x] Assign Read and  Write access so they can review and provide feedback via commits.
+- [x] Once they accept the invite, mentors will be able to view your repository.
 
-### 3. Complete the Plugin Task
+**3. Complete the Plugin Task**
 
-### 4. Document and Test Your Plugin
-Your repository should include:
+**4. Document and Test Your Plugin**
 
-A clear README.md explaining:
+_**Your repository should include:**_
 
-What your plugin does
+- A clear README.md explaining:
+  - What your plugin does
+  - How to install and test it
+  - Any assumptions or limitations
 
-How to install and test it
+- Clean, well-commented code
 
-Any assumptions or limitations
+- Functional plugin packaging (e.g., XML manifest, PHP logic)
 
-Clean, well-commented code
+- Optional extras such as screenshots or screencasts
 
-Functional plugin packaging (e.g., XML manifest, PHP logic)
-
-Optional extras such as screenshots or screencasts
-
-5. Notify the Mentors
-Once your code is committed and access has been granted:
-
-Send a message to the Joomla Academy team (email, issue tracker, or platform they specify).
+**5. Notify the Mentors**
+> [!IMPORTANT]
+> Once your code is committed and access has been granted:\
+> Send a message to the Joomla Academy team (email, issue tracker, or platform they specify).
 
 Include:
-
-A short summary of your plugin
-
-Confirmation that they’ve been invited to your GitHub repository
-
-Anything you’d like them to review or provide feedback on
+- A short summary of your plugin
+- Confirmation that they’ve been invited to your GitHub repository
+- Anything you’d like them to review or provide feedback on
 
 ## When you have completed the task.
 
