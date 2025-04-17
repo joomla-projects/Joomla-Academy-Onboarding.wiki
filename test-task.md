@@ -34,3 +34,5 @@ Use the appropriate Joomla content plugin lifecycle events to hook into article 
 *  Meta keywords are generated dynamically and stored properly.
 
 *  Code is well-organised, commented, and adheres to Joomla coding standards.
+
+Thinking around the issue and making good choices for improvements will be rewarded
