@@ -8,6 +8,7 @@ Building upon the successful GSoC 2022 SEO project, this initiative aims to furt
 - Develop new social media integration capabilities
 
 **Project Resources:**
+- Joomla Academy Repository: https://github.com/joomla-projects/JA-Enhanced-SEO
 - GSoC 2022 Project: [https://summerofcode.withgoogle.com/archive/2022/projects/7uMIihJR](https://summerofcode.withgoogle.com/archive/2022/projects/7uMIihJR)
 - GitHub Repository: [https://github.com/alisha-kamat/GSoC-2022-Work-Report](https://github.com/alisha-kamat/GSoC-2022-Work-Report)
 
