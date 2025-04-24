@@ -8,6 +8,7 @@ This project focuses on expanding Joomla's migration capabilities, building on t
 - Implement user-friendly progress tracking
 
 **Project Resources:**
+- Joomla Academy Repository: https://github.com/joomla-projects/JA-Advanced-Migration-Tool
 - GitHub Repository: [https://github.com/joomla-projects/soc23_joomla-converter](https://github.com/joomla-projects/soc23_joomla-converter)
 - Mattermost Channel: [https://joomlacommunity.cloud.mattermost.com/main/channels/ospp-23---wordpress-to-joomla-migration-tests](https://joomlacommunity.cloud.mattermost.com/main/channels/ospp-23---wordpress-to-joomla-migration-tests)
 
