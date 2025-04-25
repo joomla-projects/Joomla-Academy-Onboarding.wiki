@@ -48,12 +48,12 @@ _**Your repository should include:**_
 **5. Notify the Mentors**
 > [!IMPORTANT]
 > Once your code is committed and access has been granted:\
-> Send a message to the Joomla Academy team (email, issue tracker, or platform they specify).
+> Send a message to the Joomla Academy team via the [Discussions channel](https://github.com/joomla-projects/Joomla-Academy-Onboarding/discussions/4).
 
 Include:
-- A short summary of your plugin
+- A link to your private repository for the plugin
 - Confirmation that they’ve been invited to your GitHub repository
-- Anything you’d like them to review or provide feedback on
+- For anything you’d like them to review or provide feedback on - create an Issue on your own repository and add a link additonally.
 
 ## When you have completed the task.
 
