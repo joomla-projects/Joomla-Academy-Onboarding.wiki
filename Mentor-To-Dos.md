@@ -21,5 +21,6 @@ Throughout all phases, the Well-Being Mentors are on hand to assist both mentors
 ### Other Mentors
 There may be other mentors brought in for specific purposes (such UX specialist, API specialist, documentation) and their duties will be outlined at that time.
 
+**All members are to remind any student that reaches out to them directly to use Discussions in Github.**
 
 _under review_
