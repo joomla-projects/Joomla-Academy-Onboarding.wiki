@@ -22,6 +22,7 @@
 ## Student Responsibilities
 - [Students Need To](students-need-to)
 ## Mentor Responsibilities
+- [Mentors](mentors)
 - [Mentor to-dos](mentor-to-dos)
 - [Mentor Resources](mentor-resources)
 ## Sponsors
