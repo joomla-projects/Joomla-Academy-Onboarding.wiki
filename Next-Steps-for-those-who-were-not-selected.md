@@ -1,7 +1,7 @@
 ## 🚀 Alternative Roles & Opportunities
 
 Congratulations on trying, you have done more than most in entering and being considered.
-Not everyone can be the chosen student but there are plenty of ways to stay active, learn new skills and contribute to Joomla. If your project submission wasn’t selected, consider one of the following roles:
+Not everyone can be the chosen student but there are plenty of ways to stay active, learn new skills and contribute to Joomla. If your project submission wasn’t selected, please do consider one of the following roles:
 
 ### 1. Documentation Contributor
 - **What you do:** Write or improve user guides and tutorials.  
