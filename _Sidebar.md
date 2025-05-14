@@ -21,6 +21,7 @@
   - [› Git Workflow](git-workflow)
 ## Student Responsibilities
 - [Students Need To](students-need-to)
+- [If I am not selected](next-steps)
 ## Mentor Responsibilities
 - [Mentors](mentors)
 - [Mentor to-dos](mentor-to-dos)
