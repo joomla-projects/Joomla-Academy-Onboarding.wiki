@@ -6,8 +6,8 @@ Thank you for your support!
 
 ## 🏆 Founding Sponsors
 
-- **JAB eV**
-- **reDim**
+- **[JAB eV](https://www.jabev.de/)**
+- **[reDim](https://www.redim.de/)**
 - **djumla** – *David Jardin*
 - **Phil Walton** – *SoftForge*
 - **tec-promotion** – *Stefan Wendhausen*
