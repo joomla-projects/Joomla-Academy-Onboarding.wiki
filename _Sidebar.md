@@ -4,7 +4,6 @@
   - [› About the Joomla Academy](about)
   - [› Program Structure](program-structure)
   - [› Timeline for April 2026 Intake](timeline-april-2026)
-  - [› Timeline for April 2025 Intake](timeline-april-2025)
   - [› Enhanced SEO Integration](enhanced-seo-integration)
   - [› Advanced Migration Tools](advanced-migration-tools)
   - [› Eligibility Requirements](eligibility-requirements)
