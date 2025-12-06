@@ -37,7 +37,7 @@ Our program operates on a structured timeline to ensure a cohesive learning expe
 3. **Mentorship Phase:** Active learning and contribution under mentorship.
 4. **Project Completion:** Finalisation and integration of contributions.
 
-For specific dates and milestones, refer to our [Timeline](https://github.com/joomla-projects/Joomla-Academy-Onboarding/wiki/Timeline) section.
+For specific dates and milestones, refer to our [Timeline](https://github.com/joomla-projects/Joomla-Academy-Onboarding/wiki/timeline-april-2026) section.
 
 ---
 
